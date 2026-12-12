@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.1202"
+  version: "1.0.1207"
 
 package:
   name: aws-emulator
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/aws/aws-emulator/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c3f5c8cc005211c7ed747f52692f264e92136ddb5e534dc6257c6fc9ddfc16b8
+  sha256: 0d0eecd25a9b96bbfcc3909708b307fa1963837b6c43747be0790e7d3ccf61c0
 
 build:
   number: 0
